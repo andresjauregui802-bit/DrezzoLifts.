@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Motivación</title>
+    <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="cssMot.css">
+
+</head>
+
+<body>
+
+<header>
+    <h1>NO ES MOTIVACIÓN</h1>
+    <p>ES DISCIPLINA</p>
+</header>
+
+<nav>
+    <a href="index.html">Inicio</a>
+    <a href="motivacion.html">Motivación</a>
+    <a href="hipertrofia.html">Hipertrofia</a>
+    <a href="exercises.html">Rutinas</a>
+    <a href="nutricion.html">Dietas</a>
+</nav>
+
+<section class="reels">
+    <h2>Motivación diaria</h2>
+
+    <div class="reels-container">
+        <!-- VIDEO 1 -->
+        <video src="video1.mp4" muted loop></video>
+
+        <!-- VIDEO 2 -->
+        <video src="video2.mp4" muted loop></video>
+
+        <!-- VIDEO 3 -->
+        <video src="video4.mp4" muted loop></video>
+    </div>
+</section>
+
+
+<section class="frase-container">
+    <h3>MENTALIDAD</h3>
+
+    <div class="frase-box">
+        <p id="frase"></p>
+    </div>
+
+    <button class="frase-btn" onclick="nuevaFrase()">Cambiar frase</button>
+</section>
+
+
+
+<section class="contador">
+    <h3>¿Entrenaste hoy?</h3>
+    <button onclick="entreneHoy()">Sí 💪</button>
+    <p id="contadorTexto"></p>
+</section>
+
+<script src="motivacion.js"></script>
+</body>
+</html>
